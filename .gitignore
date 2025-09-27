@@ -1,0 +1,11 @@
+node_modules/
+download/
+.DS_Store
+*.log
+*.mpd
+# Temporary files from scripts
+*.tmp
+*.temp
+# Environment files
+.env
+.env.local
